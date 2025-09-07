@@ -42,6 +42,7 @@ Salida esperada:
     [DB] Base de datos inicializada correctamente
     [SERVIDOR] Escuchando en localhost:5000 ...
 El servidor escuchará en localhost:5000 y creará la base de datos `chat.db` si no existe.
+
 ### 2. Conectar un cliente
 Abrir otra terminal en la misma carpeta y ejecutar:
 
@@ -50,6 +51,7 @@ El cliente se conectará al servidor y pedirá ingresar mensajes.
 
     [CLIENTE] Conectado a localhost:5000
     Escriba mensaje ("éxito" para salir):
+
 ### 3. Enviar mensajes
 - Escribe cualquier texto y presiona Enter → el servidor lo guarda en la DB y devuelve confirmación con timestamp.
 - Escribe éxito → el cliente se desconectará.
@@ -93,7 +95,7 @@ ID    Contenido            Fecha                IP Cliente
 ## Repositorio
 El proyecto se encuentra disponible en GitHub:
 
-
+[https://github.com/MarysolH/chatBasico.git](https://github.com/MarysolH/chatBasico.git)
 ## Autor
 Marysol Haedo - Comisión E 2025
 
